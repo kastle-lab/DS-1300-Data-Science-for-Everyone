@@ -33,10 +33,10 @@ Students who successfully complete this course can:
 Website: <https://coganshimizu.com>
 
 ## Office and Communications
-Office (Physical): Joshi 391<br>
+Office (Physical): Joshi 391, Joshi 365, Russ 224<br>
 Office (Virtual): <https://wright.webex.com/meet/cogan.shimizu>
 
-Office Hours (In-Person): TBD
+Office Hours (In-Person):<br> Tue : 11:00 am - 12:00 pm (Joshi 365)<br> Thu: 11:00 am - 12:00 pm (Russ 224)<br>
 Office Hours (Virtual): By appointment.
 
 ## Class Hours
