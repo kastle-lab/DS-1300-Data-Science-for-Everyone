@@ -77,18 +77,18 @@ Aside from posted extra credit (if any), there will be no opportunities to impro
 
 ## Course Content Outline
 
-| **Week #** |        **Content**        |
-| :---------: | :-----------------------: |
-|   Week 1    |   Intro to DS and business understadning  |
-|   Week 2    |   Data Mining and extraction |
-|   Week 3    |   Data cleaning  |
-|   Week 4    | Data Analysis |
-|   Week 5-6    |       Feature Engineering      |
-|   Week 7-9   |  Predictive modelling   |
-|  Week 10 |       Interpreting Results       |
-| Week 11  |   Introducing GenAI;Ethical AI   |
-| Week 12-14  |   Project work   |
-| Week 15  |   Final Project Deliverable  |
+| **Week #** |                  **Content**                  |
+| :--------: | :-------------------------------------------: |
+|   Week 1   |   Intro to DS and business understanding      |
+|   Week 2   |        Introducing GenAI; Ethical AI          |
+|   Week 3   |         Data mining and extraction            |
+|   Week 4   |                 Data cleaning                 |
+|   Week 5   |                 Data analysis                 |
+|   Week 6   |  Statistical simulation; Feature engineering  |
+| Week 7-11  |             Predictive modelling              |
+| Week 11-12 |    Interpreting results; Reporting insights   |
+| Week 12-14 |                 Project work                  |
+|   Week 15  |          Final project deliverable            |
 
 ## GenAI Usage
 In this course, you are permitted to use Generative AI tools to assist with writing code or building data workflows in Orange; however, under no circumstances may you use GenAI to write, outline, or generate any portion of your written reports. All analysis, insights, and communication of findings must be entirely your own original work. If you choose to utilize AI for technical assistance, you bear full and ultimate responsibility for the output. You are expected to act ethically by critically evaluating, testing, and verifying any AI-generated code for accuracy and bias rather than blindly trusting the results, ensuring that all submitted work meets the highest standards of academic integrity.
